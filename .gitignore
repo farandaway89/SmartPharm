@@ -1,0 +1,58 @@
+# Build directories
+build/
+build-*/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Qt
+*.pro.user
+*.autosave
+.qmake.stash
+*.user
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+
+# Executables
+SmartPharm
+SCADAApp
+SCADA_Application
+
+# Object files
+*.o
+*.obj
+*.so
+*.a
+*.lib
+
+# Qt MOC/UIC/RCC generated files
+*_autogen/
+
+# IDE
+.qt/
+.qtcreator/
+.vscode/
+.idea/
+.cache/
+.qtc_clangd/
+
+# Backup files
+*.backup
+*.broken
+*.save
+*.save.*
+temp_*.txt
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
